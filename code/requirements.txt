@@ -1,0 +1,13 @@
+metriq-gym==0.9.0
+opensquirrel==0.9.1
+qbraid==0.13.1
+qbraid-core==0.6.67
+qi-compute-api-client==0.66.0
+qiskit==2.3.1
+qiskit-aer==0.18.4
+qiskit-experiments==0.14.2
+qiskit-ibm-runtime==0.49.1
+qiskit-ionq==1.2.0
+qiskit-qasm3-import==0.6.0
+qiskit-quantuminspire==0.18.7
+quantuminspire==4.3.0

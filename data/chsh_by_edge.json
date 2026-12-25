@@ -1,0 +1,98 @@
+[
+ {
+  "qubits": [
+   2,
+   5
+  ],
+  "S": 2.462,
+  "stat_uncertainty": 0.05
+ },
+ {
+  "qubits": [
+   4,
+   6
+  ],
+  "S": 2.54,
+  "stat_uncertainty": 0.049
+ },
+ {
+  "qubits": [
+   1,
+   4
+  ],
+  "S": 2.534,
+  "stat_uncertainty": 0.049
+ },
+ {
+  "qubits": [
+   7,
+   8
+  ],
+  "S": 2.47,
+  "stat_uncertainty": 0.05
+ },
+ {
+  "qubits": [
+   0,
+   2
+  ],
+  "S": 2.474,
+  "stat_uncertainty": 0.05
+ },
+ {
+  "qubits": [
+   1,
+   3
+  ],
+  "S": 2.646,
+  "stat_uncertainty": 0.047
+ },
+ {
+  "qubits": [
+   4,
+   7
+  ],
+  "S": 2.566,
+  "stat_uncertainty": 0.048
+ },
+ {
+  "qubits": [
+   6,
+   8
+  ],
+  "S": 2.22,
+  "stat_uncertainty": 0.052
+ },
+ {
+  "qubits": [
+   0,
+   1
+  ],
+  "S": 2.566,
+  "stat_uncertainty": 0.049
+ },
+ {
+  "qubits": [
+   2,
+   4
+  ],
+  "S": 2.516,
+  "stat_uncertainty": 0.049
+ },
+ {
+  "qubits": [
+   3,
+   6
+  ],
+  "S": 2.696,
+  "stat_uncertainty": 0.047
+ },
+ {
+  "qubits": [
+   5,
+   7
+  ],
+  "S": 2.172,
+  "stat_uncertainty": 0.053
+ }
+]

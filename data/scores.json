@@ -1,0 +1,190 @@
+{
+ "device": "Tuna-9",
+ "configs": {
+  "bseq": {
+   "benchmark_name": "BSEQ",
+   "shots": 1000
+  },
+  "mirror_8q_4l": {
+   "benchmark_name": "Mirror Circuits",
+   "width": 8,
+   "num_layers": 4,
+   "two_qubit_gate_prob": 0.5,
+   "two_qubit_gate_name": "CNOT",
+   "shots": 1000,
+   "num_circuits": 10,
+   "seed": 20261225
+  },
+  "mirror_8q_64l": {
+   "benchmark_name": "Mirror Circuits",
+   "width": 8,
+   "num_layers": 64,
+   "two_qubit_gate_prob": 0.5,
+   "two_qubit_gate_name": "CNOT",
+   "shots": 1000,
+   "num_circuits": 10,
+   "seed": 20261225
+  },
+  "wit_7q": {
+   "benchmark_name": "WIT",
+   "num_qubits": 7,
+   "shots": 8192
+  },
+  "qft_4q": {
+   "benchmark_name": "Quantum Fourier Transform",
+   "shots": 1000,
+   "num_qubits": 4,
+   "max_circuits": 3,
+   "method": 1,
+   "use_midcircuit_measurement": false
+  },
+  "qft_8q": {
+   "benchmark_name": "Quantum Fourier Transform",
+   "shots": 1000,
+   "num_qubits": 8,
+   "max_circuits": 3,
+   "method": 1,
+   "use_midcircuit_measurement": false
+  }
+ },
+ "scores": {
+  "bseq": {
+   "largest_connected_size": 9,
+   "fraction_connected": 1.0,
+   "score": {
+    "value": 9.0,
+    "uncertainty": null
+   }
+  },
+  "mirror_8q_4l": {
+   "success_probability": {
+    "value": 0.403,
+    "uncertainty": 0.004905007645253981
+   },
+   "polarization": {
+    "value": 0.4006588235294118,
+    "uncertainty": 0.004924242969353016
+   },
+   "binary_success": true,
+   "score": {
+    "value": 0.4006588235294118,
+    "uncertainty": 0.004924242969353016
+   }
+  },
+  "mirror_8q_64l": {
+   "success_probability": {
+    "value": 0.004,
+    "uncertainty": 0.00063118935352238
+   },
+   "polarization": {
+    "value": 9.411764705882362e-05,
+    "uncertainty": 0.0006336646058891344
+   },
+   "binary_success": false,
+   "score": {
+    "value": 9.411764705882362e-05,
+    "uncertainty": 0.0006336646058891344
+   }
+  },
+  "wit_7q": {
+   "expectation_value": {
+    "value": 0.3990478515625,
+    "uncertainty": 0.005410500764367591
+   },
+   "score": {
+    "value": 0.3990478515625,
+    "uncertainty": 0.005410500764367591
+   }
+  },
+  "qft_4q": {
+   "accuracy_score": {
+    "value": 0.126,
+    "uncertainty": 0.048
+   },
+   "score": {
+    "value": 0.126,
+    "uncertainty": 0.048
+   }
+  },
+  "qft_8q": {
+   "accuracy_score": {
+    "value": 0.001,
+    "uncertainty": 0.001
+   },
+   "score": {
+    "value": 0.001,
+    "uncertainty": 0.001
+   }
+  }
+ },
+ "ideal_simulation": {
+  "bseq": {
+   "largest_connected_size": 9,
+   "fraction_connected": 1.0,
+   "score": {
+    "value": 9.0,
+    "uncertainty": null
+   }
+  },
+  "mirror_8q_4l": {
+   "success_probability": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   },
+   "polarization": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   },
+   "binary_success": true,
+   "score": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   }
+  },
+  "mirror_8q_64l": {
+   "success_probability": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   },
+   "polarization": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   },
+   "binary_success": true,
+   "score": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   }
+  },
+  "wit_7q": {
+   "expectation_value": {
+    "value": 0.9974365234375,
+    "uncertainty": 0.0005586789872044922
+   },
+   "score": {
+    "value": 0.9974365234375,
+    "uncertainty": 0.0005586789872044922
+   }
+  },
+  "qft_4q": {
+   "accuracy_score": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   },
+   "score": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   }
+  },
+  "qft_8q": {
+   "accuracy_score": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   },
+   "score": {
+    "value": 1.0,
+    "uncertainty": 0.0
+   }
+  }
+ }
+}
